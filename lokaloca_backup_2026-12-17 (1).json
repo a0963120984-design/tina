@@ -1,0 +1,131 @@
+{
+  "general": {
+    "topAnnouncement": "雙12購物節 | 加碼送免運",
+    "brandName": "LOKALOCA",
+    "sectionTitle": "新品熱賣",
+    "footerWebsite": "www.lokaloca.com",
+    "footerEmail": "service@lokaloca.com",
+    "footerCopyright": "© 2026 LOKALOCA 路迦小舖 All Rights Reserved.",
+    "heroBadge": "限時加碼送免運",
+    "heroTitle": "雙12購物節",
+    "heroCta": "立即選購心動好禮",
+    "heroBgMode": "stripes",
+    "heroBgImage": "",
+    "discountTiers": [
+      {
+        "min": 999,
+        "off": 88
+      },
+      {
+        "min": 1999,
+        "off": 188
+      },
+      {
+        "min": 2999,
+        "off": 288
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": 1,
+      "title": "電子功德敲木魚紓壓小夜燈 | 三檔調光氣氛燈 | 軟矽膠木槌手感超好 | 創意趣味禮物 | 搞笑療癒系女生男生交換禮物充電木魚小夜燈",
+      "shortTitle": "電子功德敲木魚紓壓小夜燈",
+      "origPrice": 2299,
+      "price": 799,
+      "maxPrice": null,
+      "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80",
+      "fallbackBg": "fce7f3",
+      "fallbackText": "電子功德木魚小夜燈",
+      "variants": [
+        "櫻花粉（含木槌）",
+        "奶霜白（含木槌）"
+      ],
+      "desc": "輕敲一下「功德 +1」，內建柔和三檔暖光與清脆木魚音效（可切換靜音模式），USB-C 充電超長續航，交換禮物人氣王！"
+    },
+    {
+      "id": 2,
+      "title": "【暖暖一大袋零食抱枕】【Q彈軟萌】日本熱銷心意禮物一大袋零食毛絨超軟萌抱枕生日禮物",
+      "shortTitle": "暖暖一大袋零食抱枕",
+      "origPrice": 2999,
+      "price": 799,
+      "maxPrice": null,
+      "image": "https://images.unsplash.com/photo-1555448248-2571daf6344b?auto=format&fit=crop&w=800&q=80",
+      "fallbackBg": "ffe4e6",
+      "fallbackText": "暖暖一大袋零食抱枕",
+      "variants": [
+        "蜜桃小豬 8隻裝",
+        "恐龍樂園 8隻裝",
+        "柴犬家族 8隻裝"
+      ],
+      "desc": "拉開拉鍊裡面藏著 8 隻獨立 Q 彈小玩偶！親膚短毛絨面料不掉毛，可當午睡枕、沙發靠墊，送女友或閨蜜超暖心。"
+    },
+    {
+      "id": 3,
+      "title": "一鹿有你一克拉莫桑鑽項鍊 | 可過測鑽筆 | 附GRA證書證書 | S925純銀鍍白金 | 手工精鑲工藝 | 浪漫女生聖誕禮物火熱熱賣女生項鍊",
+      "shortTitle": "一鹿有你一克拉莫桑鑽項鍊",
+      "origPrice": 3580,
+      "price": 1899,
+      "maxPrice": 2499,
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80",
+      "fallbackBg": "1e293b",
+      "fallbackText": "一鹿有你莫桑鑽項鍊",
+      "variants": [
+        "經典禮盒版（1克拉）",
+        "永生花玫瑰禮盒版（1克拉）"
+      ],
+      "desc": "寓意「一路有你」，採用 D 色 VVS1 級高火彩莫桑鑽，100% 通過測鑽筆檢驗，通體 S925 純銀電鍍白金防過敏。"
+    },
+    {
+      "id": 4,
+      "title": "致敬黑膠美學經典 | 攬月時鐘黑膠藍牙喇叭 | 3D月球光影氛圍燈 | HIFI級環繞重低音 | LED液晶時鐘 | 最受歡迎男女生日聖誕禮物黑膠藍牙喇叭",
+      "shortTitle": "攬月時鐘黑膠藍牙喇叭",
+      "origPrice": 5699,
+      "price": 1899,
+      "maxPrice": null,
+      "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80",
+      "fallbackBg": "f3e8e2",
+      "fallbackText": "攬月時鐘黑膠藍牙喇叭",
+      "variants": [
+        "櫻花粉金",
+        "復古胡桃木",
+        "典雅珍珠白"
+      ],
+      "desc": "結合黑膠唱盤旋轉美學與 3D 月球暖光小夜燈，內建雙鬧鐘與 LED 時間顯示，藍牙 5.3 穩定連接，音質純淨立體。"
+    }
+  ],
+  "policies": {
+    "about": {
+      "title": "關於我們 | LOKALOCA 路迦小舖",
+      "content": "LOKALOCA 路迦小舖致力於為日常注入溫暖與驚喜，精選兼具設計美感、實用性與療癒氛圍的質感好物。\n\n無論是犒賞努力生活的自己，或是為重要的人挑選生日、聖誕與紀念日禮物，我們都希望每一份包裹打開的瞬間，都能成為令人心動的回憶。"
+    },
+    "shipping": {
+      "title": "付款和配送說明",
+      "content": "【付款方式】\n• 信用卡線上刷卡（支援 VISA / MasterCard / JCB）\n• LINE Pay / 街口支付\n• 超商取貨付款（7-ELEVEN / 全家）\n\n【配送時間】\n• 活動期間全館享「限時加碼免運費」。\n• 現貨商品於下單後 1-2 個工作天內寄出，超商取貨約 2-3 天送達指定門市，宅配約 1-2 天送達。"
+    },
+    "howtobuy": {
+      "title": "如何購買",
+      "content": "1. 瀏覽商品並點擊「加入購物車」或點開商品選擇款式與數量。\n2. 點擊右上角購物車圖示，系統將自動為您計算滿額折抵金額。\n3. 填寫收件資訊並選擇付款配送方式，完成結帳後即可於信箱收到訂單通知。"
+    },
+    "faq": {
+      "title": "FAQ 常見問題",
+      "content": "Q：滿額折抵需要輸入折扣碼嗎？\nA：不需要！只要購物車小計達到活動門檻，系統結帳時將自動為您折抵。\n\nQ：商品有提供保固嗎？\nA：小夜燈與藍牙音響類商品皆享有 6 個月非人為損壞保固服務。"
+    },
+    "contact": {
+      "title": "聯絡我們",
+      "content": "若有任何訂單問題、禮品客製化或團購合作需求，歡迎隨時與我們聯繫：\n\n• 客服信箱：service@lokaloca.com\n• 服務時間：週一至週五 10:00 - 18:00（國定假日除外）"
+    },
+    "returns": {
+      "title": "退貨退款政策",
+      "content": "依據消費者保護法規定，LOKALOCA 提供商品到貨次日起算 7 天鑑賞期（鑑賞期非試用期）。\n\n退貨商品須保持全新未使用狀態且包裝完整（含主商品、配件、贈品及原包裝盒），聯繫客服信箱後將由專人協助辦理退貨退款。"
+    },
+    "privacy": {
+      "title": "隱私保護政策",
+      "content": "LOKALOCA 路迦小舖非常重視您的個人資料保護，所有交易過程均採用 SSL 最高等級加密傳輸，絕不會將您的個人資料提供給無關之第三方。"
+    },
+    "terms": {
+      "title": "網站使用條款",
+      "content": "當您使用本網站服務時，即表示您已閱讀、瞭解並同意接受本服務條款之所有內容。本網站所有圖片與文字版權均屬 LOKALOCA 所有。"
+    }
+  }
+}
